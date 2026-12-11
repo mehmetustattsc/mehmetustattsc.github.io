@@ -1,3 +1,10 @@
-<!DOCTYPE html><meta charset="utf-8"><title>Taşındı</title>
-<script>location.replace('https://meistergames.github.io'+location.pathname+location.search+location.hash)</script>
-<p>Bu sayfa taşındı: <a href="https://meistergames.github.io/TTSC/">meistergames.github.io</a></p>
+<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taşındı</title>
+<body style="font-family:-apple-system,sans-serif;padding:20px;background:#f6f1ea;color:#2a1a10">
+<script>
+var NEW='https://meistergames.github.io'+location.pathname+location.search+location.hash,g=null;
+try{if(/^\/geli-im/i.test(location.pathname))g=localStorage.getItem('gelisim.v1');}catch(e){}
+if(!g){location.replace(NEW);}else{document.write('<h2>Gelişim taşındı</h2><p>İlerlemeni yeni adrese taşımak için:</p><ol><li><b>Kodu kopyala</b> butonuna bas.</li><li><b>Yeni Gelişim\'i aç</b> butonuna bas.</li><li>Ben → Yedek → <b>Yedekten yükle</b> → kodu yapıştır.</li></ol><textarea id="c" readonly style="width:100%;height:110px;font-size:11px"></textarea><p><button id="k" style="font-size:17px;padding:12px 18px">Kodu kopyala</button> <a href="'+NEW+'" style="font-size:17px;margin-left:10px">Yeni Gelişim\'i aç</a></p>');
+var c=document.getElementById('c');c.value='GLS1:'+btoa(unescape(encodeURIComponent(g)));
+document.getElementById('k').onclick=function(){c.select();(navigator.clipboard?navigator.clipboard.writeText(c.value):Promise.reject()).then(function(){k.textContent='Kopyalandı ✓';},function(){document.execCommand('copy');k.textContent='Kopyalandı ✓';});};}
+</script>
+<noscript><a href="https://meistergames.github.io/">meistergames.github.io</a></noscript>
